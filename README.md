@@ -1,24 +1,31 @@
-# Building practical AI workflows and tools
+<p align="center">
+  <a href="https://gwarket.com/"><img src="assets/gwarket-banner.png" alt="Gwarket — Practical AI for everyday work" width="100%"></a>
+</p>
 
-I turn ambiguous work into small, inspectable systems with explicit inputs, human approval, verifiable outputs, and honest boundaries.
+# Hi, I'm Aaron 👋
+
+I turn messy, ambiguous work into small AI systems you can inspect: clear inputs, a human approval step, outputs you can verify, and limits written down instead of hidden.
+
+我把模糊的工作拆成小而可檢查的 AI 流程。方法與實測寫在 [Gwarket](https://gwarket.com/)，影片在 [YouTube](https://www.youtube.com/@GwarketAH)。
 
 ## Featured projects
 
-| Project | What it demonstrates |
+| Project | What it does |
 | --- | --- |
-| [Project Cockpit](https://github.com/Gwarket-aaron/project-cockpit) | A local-first multi-project workspace with visible stages, next actions, search, and portable JSON backup. |
-| [Image Director](https://github.com/Gwarket-aaron/image-director) | A reusable AI skill that turns rough visual intent into a structured, revision-ready image specification. |
-| [Obsidian × Codex Knowledge Starter](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter) | A clean-room knowledge workflow that separates immutable sources, reviewed synthesis, human confirmation, and cited answers. |
-| [Evidence-Led Paper Reading](https://github.com/Gwarket-aaron/evidence-led-paper-reading) | A reusable AI skill that turns academic PDFs into traceable evidence maps, structured analysis, and citation-ready notes. |
+| [Vector Store Benchmark (Windows)](https://github.com/Gwarket-aaron/vector-store-benchmark-windows) | Nine vector databases on the same 20k-passage workload, with filtered search, exact-neighbor recall and every raw query result. |
+| [skill-lint](https://github.com/Gwarket-aaron/skill-lint) | A zero-dependency linter for AI agent skills: token budget, trigger collisions, broken links and unsafe instructions. |
+| [Project Cockpit](https://github.com/Gwarket-aaron/project-cockpit) | A local-first workspace that keeps each project's stage, blockers and next step visible. |
+| [Evidence-Led Paper Reading](https://github.com/Gwarket-aaron/evidence-led-paper-reading) | An agent skill that turns academic PDFs into evidence maps with page-level citations. |
+| [Obsidian × Codex Knowledge Starter](https://github.com/Gwarket-aaron/obsidian-codex-knowledge-starter) | A knowledge-base starter that keeps sources, reviewed notes and cited answers separate. |
+| [Image Director](https://github.com/Gwarket-aaron/image-director) | An agent skill that turns rough visual ideas into structured, revisable image prompts. |
 
-## Working principles
+## How I work
 
 - Make the first useful result small enough to inspect.
-- Keep facts, decisions, permissions, and human approval visible.
-- Prefer local-first and reversible workflows when private material is involved.
-- Separate implementation readiness from real-world validation.
-- Ship documentation, tests, privacy boundaries, and explicit limitations with the artifact.
+- Keep facts, decisions, permissions and human approval visible.
+- Prefer local-first, reversible workflows when private material is involved.
+- Ship documentation, tests and stated limitations with the code.
 
-Each public project includes a stable release, automated package validation, and documented evidence boundaries.
+## Elsewhere
 
-More work and case notes: [Gwarket](https://gwarket.com/)
+[Website](https://gwarket.com/) · [YouTube](https://www.youtube.com/@GwarketAH) · [Threads](https://www.threads.com/@gwarketai) · [Instagram](https://www.instagram.com/gwarketai/) · [TikTok](https://www.tiktok.com/@gwarketai)
